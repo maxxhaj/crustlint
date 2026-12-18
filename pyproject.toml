@@ -1,0 +1,13 @@
+[project]
+name = "crustlint"
+version = "0.1.0"
+description = "Find and fix mistakes in Crustdata search API requests before they cost a call"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+crustlint = "crustlint.cli:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
